@@ -1,0 +1,1 @@
+[![.NET Integration Tests](https://github.com/mohammedfaizankhalil/UserManagementApi/actions/workflows/ci.yml/badge.svg)](https://github.com/mohammedfaizankhalil/UserManagementApi/actions/workflows/ci.yml)
